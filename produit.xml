@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<dataset>
+    <classes>
+
+        <class><id>0</id><name>fish</name></class>
+        <class><id>1</id><name>jellyfish</name></class>
+        <class><id>2</id><name>penguin</name></class>
+        <class><id>3</id><name>puffin</name></class>
+        <class><id>4</id><name>shark</name></class>
+        <class><id>5</id><name>starfish</name></class>
+        <class><id>6</id><name>stingray</name></class>
+
+    </classes>
+</dataset>
+<!-- -->
